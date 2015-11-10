@@ -1,1 +1,13 @@
-Welcome to the html_y_css wiki!
+Estructura Básica en HTML
+```html
+<!doctype html>
+<html>
+<head>
+   <meta charset="UTF-8">
+<title>Título de la página</title>
+</head>
+<body>
+
+</body>
+</html>
+```
