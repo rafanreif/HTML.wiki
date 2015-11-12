@@ -1,4 +1,4 @@
-# Formación de reglas CSS
+### Formación de reglas CSS
 
 **selector { propiedad : valor }**
 ```css
