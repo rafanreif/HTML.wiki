@@ -1,0 +1,1 @@
+![Tipo de fuentes](http://www.arredemo.es/wp-content/uploads/2013/04/serif.jpg)
