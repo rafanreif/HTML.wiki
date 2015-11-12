@@ -5,3 +5,4 @@
 5. [Selector de Identidad](https://github.com/rafanreif/html_y_css/wiki/Selector-de-Identidad)
 6. [Selectores Descendentes](https://github.com/rafanreif/html_y_css/wiki/Selectores-Descendentes)
 7. [Marcas de aspecto](https://github.com/rafanreif/HTML/wiki/Marcas-de-aspecto)
+8. [Tabla de colores para HTML](https://github.com/rafanreif/HTML/wiki/Tabla-de-colores-para-HTML)
