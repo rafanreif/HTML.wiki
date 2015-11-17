@@ -19,7 +19,11 @@
 		Recibir noticias <input type="radio" cheked><br>
 		Asunto <textarea name="" id="" cols="30" rows="10"></textarea><br>
 		<input type="submit"s>
-		
+		<select>
+		<option>Opción 1</option>	
+		<option>Opción 2</option>	
+		<option>Opción 3</option>	
+		</select>
 	</form>
 	
 	
